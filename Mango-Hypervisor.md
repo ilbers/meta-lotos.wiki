@@ -1,8 +1,8 @@
-## Introduction
+### Introduction
 
 Mango hypervisor is a piece of software that allows running several operating systems (guests) in full isolation on a single system. Hardware resources and peripheral devices are assigned statically to every guest.
 
-## Mango features
+### Mango features
 
  * ARM virtualization extension support
  * Guest OS boot image caching
