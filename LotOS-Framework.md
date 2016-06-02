@@ -1,7 +1,7 @@
 ## What Is LotOS?
 
 LotOS is a framework integrating the most popular open-source operating systems with Mango Hypervisor. Based on Yocto, this framework provides a way to build a complete flash image with Linux and FreeRTOS running in 
-[Mango](https://github.com/ilbers/meta-lotos/wiki/LotOS-Framework) virtual machines.
+[Mango](https://github.com/ilbers/meta-lotos/wiki/Mango-Hypervisor) virtual machines.
 
 ![LotOS Framework](http://dl.ilbers.de/~asmirnov/imgs/lotos-github.png)
 
